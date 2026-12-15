@@ -69,16 +69,48 @@ Whenever useful, the volumes include:
 - engineering checklists;
 - review questions and self-assessment.
 
+## Engineering Mastery curriculum
+
+This repository also serves as the public navigation hub for the 32-course Engineering Mastery program. The thematic reference volumes above and below remain an independent technical library. Course repositories have separate access and licensing terms; a public index does not grant access to their materials.
+
+| Document | Purpose |
+|---|---|
+| [Courses](COURSES.md) | Catalog of 32 courses across six areas |
+| [Study roadmap](STUDY_ROADMAP.md) | Foundation, specialization and integration paths |
+| [Competency matrix](COMPETENCY_MATRIX.md) | Expected outcomes and evidence of competence |
+| [Quality policy](QUALITY_POLICY.md) | Validation gates and release discipline |
+| [Platforms](PLATFORMS.md) | Reference environments, tools and qualification boundaries |
+| [Methodology](docs/methodology.md) | Practical learning and assessment |
+| [Prerequisites](docs/prerequisites.md) | Entry requirements and readiness checks |
+
+### Curriculum areas
+
+- [Tools and infrastructure](curriculum/tools.md) — 4 courses.
+- [Programming languages](curriculum/languages.md) — 4 courses.
+- [Linux and operating systems](curriculum/linux.md) — 5 courses.
+- [Firmware and embedded systems](curriculum/embedded.md) — 10 courses.
+- [FPGA and digital design](curriculum/fpga.md) — 6 courses.
+- [Software engineering and quality](curriculum/software-engineering.md) — 3 courses.
+
+Curriculum availability, functional validation, target qualification and production suitability are distinct. This index does not claim accreditation, certification or complete qualification of any course.
+
 ## Repository Organization
 
 ```text
 .
 ├── README.md
+├── STUDY_ROADMAP.md
+├── COURSES.md
+├── COMPETENCY_MATRIX.md
+├── QUALITY_POLICY.md
+├── PLATFORMS.md
+├── curriculum/                 # Six course-area guides
+├── docs/                       # Methodology and prerequisites
 ├── .gitattributes
 ├── .gitignore
 ├── Parte 0 - Fundamentals/
 ├── Parte 1 - C++ Embedded/
-├── Parte 2 - Firmware & SoC/
+├── Parte 2 - Firmware & Soc/
 ├── Parte 3 - SystemVerilog & Verification/
 ├── Parte 4 - VHDL & FPGA/
 ├── Parte 5 - RTOS/
